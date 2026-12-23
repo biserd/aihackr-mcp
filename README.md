@@ -1,6 +1,16 @@
 # AIHackr MCP
 
-Read public webpages as Markdown or HTML, discover links, extract structured JSON, and run bounded crawls from your AI client.
+**Give your AI agent a public URL and get back Markdown, links, rendered HTML or structured JSON.** Connect to a hosted server without installing a browser or running a crawler.
+
+**Endpoint** · `https://aihackr.com/mcp` · Streamable HTTP
+
+Inspect all nine tools without an account using `initialize` and `tools/list`. Discovery costs no credits. Running a tool requires OAuth or an API key.
+
+## Try a documentation task
+
+> Read https://aihackr.com/docs/scrape as Markdown. Show me how to wait for a JavaScript element and cite the source URL. Use one page only.
+
+A successful Markdown scrape costs one credit. Verified accounts get **1,200 free credits monthly**. Paid plans start at **$7/month**. For a larger task, set a page limit before crawling and retrieve saved results through the REST API for seven days.
 
 ## Connect with OAuth
 
@@ -38,7 +48,7 @@ The expected heading is “Native engine fixture.” A successful Markdown scrap
 
 Verified accounts receive **1,200 free credits per UTC calendar month**. The playground, REST API, and MCP use the same workspace balance.
 
-| Plan | USD per month | Credits per month |
+| Plan | USD per month | Paid credits added each month |
 | --- | ---: | ---: |
 | Starter | $7 | 3,000 |
 | Builder | $15 | 7,500 |
